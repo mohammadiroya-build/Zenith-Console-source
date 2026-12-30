@@ -1,0 +1,16 @@
+{
+  "name": "zenith-contract-tools",
+  "version": "1.0.0",
+  "main": "compile.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Compile the Zenith Console contracts and regenerate the app bindings",
+  "dependencies": {
+    "ethers": "^6.17.0",
+    "solc": "0.8.28"
+  }
+}
